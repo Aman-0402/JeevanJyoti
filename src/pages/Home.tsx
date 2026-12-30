@@ -21,6 +21,7 @@ import Wayfinder, { floorName } from "../components/Wayfinder";
 import { BOOK, href, showRoute } from "../hospital";
 import { money } from "../format";
 import { t } from "../i18n";
+import { Photo } from "../photo";
 import { BRING, ROOM_TYPES, VISITING } from "../site";
 import { FLOORS, FLOOR_ZONE, ZONES, roomsOn } from "../way/plan.js";
 
@@ -35,6 +36,17 @@ export default function Home() {
           <a className="btn btn-lg" href={href("departments")}>{t("Departments and doctors")}</a>
         </div>
       </Wayfinder>
+
+      <section className="wrap py-14 sm:py-20" aria-labelledby="inside-title">
+        <SectionHead id="inside-title" title="Clear halls, calm rooms" text="Wide corridors, a bright waiting hall and staff who walk you to the door." />
+        <div data-reveal className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5">
+          <Photo name="hall" alt="A bright waiting hall with blue chairs" w={1200} h={900} className="aspect-[4/3] w-full rounded-md border-b-8 border-opd sm:col-span-2 lg:row-span-2 lg:h-full lg:aspect-auto" />
+          <Photo name="ward" alt="A nurse checking a patient's blood pressure" w={800} h={600} className="aspect-[4/3] w-full rounded-md border-b-8 border-wards" />
+          <Photo name="corridor" alt="A long ward corridor with a nurse and a trolley" w={800} h={600} className="aspect-[4/3] w-full rounded-md border-b-8 border-tests" />
+          <Photo name="staff" alt="A doctor and a nurse talking in a corridor" w={800} h={600} className="aspect-[4/3] w-full rounded-md border-b-8 border-critical" />
+          <Photo name="doctor" alt="A smiling doctor in a white coat" w={800} h={600} className="aspect-[4/3] w-full rounded-md border-b-8 border-mother" />
+        </div>
+      </section>
 
       <section className="bg-board py-14 text-white sm:py-20" aria-labelledby="board-title">
         <div className="wrap">

@@ -19,6 +19,14 @@
  * A missing key shows the English text, so nothing breaks; `window.__missing` lists them in development.
  */
 export const HI = {
+  "Clear halls, calm rooms": "साफ़ गलियारे, शांत कमरे",
+  "Wide corridors, a bright waiting hall and staff who walk you to the door.": "चौड़े गलियारे, रोशन प्रतीक्षा हॉल और ऐसा स्टाफ़ जो दरवाज़े तक साथ चलता है।",
+  "A bright waiting hall with blue chairs": "नीली कुर्सियों वाला रोशन प्रतीक्षा हॉल",
+  "A nurse checking a patient's blood pressure": "मरीज़ का रक्तचाप जाँचती नर्स",
+  "A long ward corridor with a nurse and a trolley": "नर्स और ट्रॉली के साथ वार्ड का लंबा गलियारा",
+  "A doctor and a nurse talking in a corridor": "गलियारे में बात करते डॉक्टर और नर्स",
+  "A smiling doctor in a white coat": "सफ़ेद कोट में मुस्कुराती डॉक्टर",
+  "A patient waiting in a quiet hospital hall": "शांत अस्पताल हॉल में इंतज़ार करती मरीज़",
   "Skip to content": "सीधे मुख्य भाग पर जाएँ",
   "Quick actions": "तुरंत करें",
   "Call": "कॉल",
@@ -50,7 +58,7 @@ export const HI = {
   "Hours": "समय",
   "Footer": "फ़ुटर",
   "Pages": "पेज",
-  "Pictures drawn for this site.": "इस साइट के लिए बनाई गई तस्वीरें।",
+  "Stock photos stand in for the real hospital.": "असली अस्पताल की जगह स्टॉक तस्वीरें लगी हैं।",
   "Registration and rates": "पंजीकरण और दरें",
   "Website by": "वेबसाइट बनाने वाले:",
   "I want a website like {name}.": "मुझे {name} जैसी वेबसाइट चाहिए।",

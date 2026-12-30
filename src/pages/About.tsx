@@ -18,6 +18,7 @@ import { PageHead, SectionHead } from "../components/Blocks";
 import Faq from "../components/Faq";
 import Registration from "../components/Registration";
 import { t } from "../i18n";
+import { Photo } from "../photo";
 
 const PROMISES = [
   ["One line to follow", "Every floor has coloured lines that lead to every department, and this site draws the same route before you leave home."],
@@ -39,6 +40,9 @@ export default function About() {
   return (
     <>
       <PageHead zone="service" title="About Jeevan Jyoti" text="A hospital that shows you the way, tells you the cost in words and keeps your records open to you." />
+      <section className="wrap pt-10 sm:pt-14">
+        <Photo name="about" alt="A patient waiting in a quiet hospital hall" w={1400} h={700} className="aspect-[2/1] max-h-[26rem] w-full rounded-md border-b-8 border-wards" />
+      </section>
       <section className="wrap py-14 sm:py-20" aria-labelledby="promise-title">
         <SectionHead id="promise-title" title="How we work" />
         <ul className="mt-8 grid gap-x-12 gap-y-8 md:grid-cols-3">

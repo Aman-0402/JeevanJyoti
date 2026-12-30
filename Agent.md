@@ -51,3 +51,6 @@ Making this site for a real hospital (do not push a real hospital's data to this
 ## Copyright header
 
 Every source file starts with the copyright notice from LICENSE (`/*! ... */` in ts, tsx, js, mjs and css; an HTML comment in html). Put the same notice at the top of every new file and never remove it. Keep `LICENSE`, the README section and the package.json author and license fields.
+
+## Photos (2026-12-31)
+Real stock photos from Pexels (free licence) now fill a Home section ("Clear halls, calm rooms", five tiles with zone-coloured bottom bars) and an About banner. They live in `public/photos/` and are credited in `PHOTOS.md`. They are stand-ins and do not show this hospital. Footer says "Stock photos stand in for the real hospital." (Hindi in `src/hi.js`). Keep any new photo to free licences, and show no brand names or logos.
