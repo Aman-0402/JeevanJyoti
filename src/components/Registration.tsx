@@ -28,14 +28,23 @@ export default function Registration() {
       <div data-reveal className="mt-8 grid gap-10 lg:grid-cols-[1.5fr_1fr]">
         <div>
           <h3 className="text-2xl font-bold">{t("Our doctors are registered")}</h3>
-          <p className="mt-2 text-lg">{t("Hospital registration no.")} <strong>{REGISTRATION.hospitalNumber}</strong></p>
+          <div className="mt-4 rounded-xl border-2 border-ink bg-signal/25 p-4 sm:p-5">
+            <p className="text-sm font-semibold text-muted">{t("Hospital registration no.")}</p>
+            <p className="mt-1 text-2xl font-bold tracking-wide tabular-nums break-words sm:text-3xl">{REGISTRATION.hospitalNumber}</p>
+          </div>
           <ul className="mt-5">
             {DOCTORS.map((d) => {
               const r = REGISTRATION.doctors[d.name];
               return (
-                <li key={d.name} className="grid gap-x-6 border-t border-line py-3 sm:grid-cols-[minmax(0,1fr)_auto]">
-                  <span className="text-lg font-bold">{t(d.name)}</span>
-                  <span className="text-lg">{r?.degree}, {t("registration no.")} <strong>{r?.number}</strong> ({t("sample")})</span>
+                <li key={d.name} className="grid gap-x-6 gap-y-1 border-t border-line py-3.5 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-center">
+                  <span>
+                    <span className="block text-lg font-bold">{t(d.name)}</span>
+                    <span className="block text-muted">{r?.degree}</span>
+                  </span>
+                  <span className="text-sm font-semibold text-muted sm:text-right">
+                    {t("registration no.")}
+                    <strong className="block text-xl tracking-wide text-ink tabular-nums">{r?.number} <span className="text-sm font-normal text-muted">({t("sample")})</span></strong>
+                  </span>
                 </li>
               );
             })}

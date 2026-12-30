@@ -14,10 +14,10 @@
  * libraries and images used here keep their own licenses.
  */
 
-import { lazy, Suspense, useState } from "react";
+import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { Box } from "lucide-react";
 import { t } from "../i18n";
-import { wants3D } from "../wants3d";
+import { lite3D, wants3D } from "../wants3d";
 import { FLOOR_ZONE, FLOORS, ZONES, roomsOn } from "../way/plan.js";
 import { SectionHead } from "./Blocks";
 import { floorName } from "./Wayfinder";
@@ -25,13 +25,26 @@ import { useReduced } from "./useReduced";
 
 const Building3D = lazy(() => import("./Building3D"));
 
-/** The building by floor: a list that always works, and a 3D model that pulls apart. 3D starts by itself only on a wide screen with a mouse. */
+/** The building by floor: a list that always works, and a 3D model that pulls apart. 3D starts by itself on a wide screen with a mouse, and on a phone once it is near (a lighter picture), unless reduced motion or Data Saver is on. */
 export default function Building() {
   const reduced = useReduced();
   const [on, setOn] = useState(wants3D);
+  const stage = useRef<HTMLDivElement>(null);
   const [selected, setSelected] = useState<string | null>(null);
   const [explode, setExplode] = useState(0.6);
   const [spin, setSpin] = useState(false);
+
+  useEffect(() => {
+    const box = stage.current;
+    if (on || !box || !lite3D()) return;
+    const near = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      setOn(true);
+      near.disconnect();
+    }, { rootMargin: "240px 0px" });
+    near.observe(box);
+    return () => near.disconnect();
+  }, [on]);
 
   return (
     <section className="wrap py-14 sm:py-20" aria-labelledby="building-title">
@@ -56,7 +69,7 @@ export default function Building() {
         </ul>
 
         <div data-reveal className="grid content-start gap-4">
-          <div className="panel relative aspect-[4/3] overflow-hidden bg-white">
+          <div ref={stage} className="panel relative aspect-[4/3] overflow-hidden bg-white">
             {on ? (
               <Suspense fallback={<p className="absolute inset-0 grid place-items-center text-muted">{t("Loading the model")}</p>}>
                 <Building3D selected={selected} explode={explode} spin={spin && !reduced}
