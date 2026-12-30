@@ -27,7 +27,7 @@ const link = "underline-offset-4 hover:underline";
 
 export default function Footer() {
   return (
-    <footer className="mt-16 bg-ink pt-12 pb-28 text-white/85 md:pb-10">
+    <footer className="mt-16 bg-ink pb-28 text-white/85 md:pb-10"><div className="floorline" aria-hidden /><div className="pt-12">
       <div className="wrap grid gap-10 md:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1.1fr_0.7fr]">
         <div className="grid content-start gap-4">
           <div className="text-white"><Logo /></div>
@@ -78,6 +78,6 @@ export default function Footer() {
           </p>
         )}
       </div>
-    </footer>
+    </div></footer>
   );
 }

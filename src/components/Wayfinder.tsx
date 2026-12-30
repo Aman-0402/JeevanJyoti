@@ -119,7 +119,7 @@ export default function Wayfinder({ children }: { children?: ReactNode }) {
             )))}
           </ol>
           {target.zone === "emergency" ? (
-            <div className="grid gap-3 rounded-[10px] bg-emergency p-4 text-white">
+            <div className="grid gap-3 rounded-md bg-emergency p-4 text-white">
               <p className="font-semibold">{t("In an emergency, do not search for the way. Tell the guard at the gate, or call.")}</p>
               <a className="btn btn-light w-fit" href={`tel:+91${HOSPITAL.phone}`}><Phone size={18} aria-hidden />{phoneText()}</a>
             </div>

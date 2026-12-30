@@ -71,7 +71,7 @@ export default function Contact() {
           </div>
           <MapEmbed />
           <a className="btn mt-4" href={directions} target="_blank" rel="noreferrer"><MapPin size={18} aria-hidden />{t("Open in Google Maps")}</a>
-          <div className="mt-6 grid gap-2 rounded-[10px] bg-emergency p-5 text-white">
+          <div className="mt-6 grid gap-2 rounded-md bg-emergency p-5 text-white">
             <h3 className="text-xl font-bold">{t("In an emergency")}</h3>
             <p className="text-lg">{rich("Call {link} or come straight to Emergency on the ground floor, open all day and night. For an ambulance in Uttar Pradesh, call {ambulance}. Do not wait for a reply on WhatsApp.", {
               link: <a className="font-extrabold underline" href="tel:112">112</a>,

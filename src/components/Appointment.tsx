@@ -106,7 +106,7 @@ export function Appointment() {
     setSent(true);
   }
 
-  const choice = "flex cursor-pointer flex-col gap-0.5 rounded-[10px] border border-edge bg-white p-3 transition-colors has-[:checked]:border-ink has-[:checked]:bg-tint has-[:checked]:ring-2 has-[:checked]:ring-ink has-[:disabled]:cursor-not-allowed has-[:disabled]:opacity-50 has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-ink";
+  const choice = "flex cursor-pointer flex-col gap-0.5 rounded-md border border-edge bg-white p-3 transition-colors has-[:checked]:border-ink has-[:checked]:bg-tint has-[:checked]:ring-2 has-[:checked]:ring-ink has-[:disabled]:cursor-not-allowed has-[:disabled]:opacity-50 has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-ink";
 
   return (
     <div className="grid gap-6 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]">
@@ -196,13 +196,13 @@ export function Appointment() {
           {sent && rich("WhatsApp is opening in a new tab. Nothing opened? {link}.", { link: <a className="underline" href={link} target="_blank" rel="noreferrer">{t("Open WhatsApp")}</a> })}
         </p>
         <p className="text-sm text-muted">{t("Opens WhatsApp with your details filled in. This website stores nothing.")}</p>
-        <p className="rounded-[10px] bg-tint p-3 text-sm">{rich("For an emergency, do not use this form. Call {link} or come to Emergency.", { link: <a className="font-bold underline" href="tel:112">112</a> })}</p>
+        <p className="rounded-md bg-tint p-3 text-sm">{rich("For an emergency, do not use this form. Call {link} or come to Emergency.", { link: <a className="font-bold underline" href="tel:112">112</a> })}</p>
       </form>
 
       <div data-reveal className="panel p-6 sm:p-8 lg:sticky lg:top-28 lg:self-start">
         <h2 className="text-2xl font-bold">{t("Your message")}</h2>
         <p className="mb-6 text-muted">{t("This is what {name} will receive on WhatsApp.", { name: HOSPITAL.name })}</p>
-        <p key={form.doctor + form.department} className="bubble ml-auto max-w-full rounded-[10px] rounded-br-sm bg-tint p-4 [overflow-wrap:anywhere] whitespace-pre-wrap">{preview}</p>
+        <p key={form.doctor + form.department} className="bubble ml-auto max-w-full rounded-md rounded-br-sm bg-tint p-4 [overflow-wrap:anywhere] whitespace-pre-wrap">{preview}</p>
       </div>
     </div>
   );

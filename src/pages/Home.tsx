@@ -36,7 +36,7 @@ export default function Home() {
         </div>
       </Wayfinder>
 
-      <section className="bg-ink py-14 text-white sm:py-20" aria-labelledby="board-title">
+      <section className="bg-board py-14 text-white sm:py-20" aria-labelledby="board-title">
         <div className="wrap">
           <div data-reveal className="max-w-[60ch]">
             <h2 id="board-title" className="title">{t("What is on each floor")}</h2>
@@ -61,7 +61,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="wrap py-14 sm:py-20" aria-labelledby="before-title">
+      <section className="bg-mist-green" aria-labelledby="before-title"><div className="wrap py-14 sm:py-20">
         <SectionHead id="before-title" title="Before you come" text="Two short lists that save a second trip." />
         <div className="mt-8 grid gap-x-16 gap-y-10 lg:grid-cols-2">
           <div data-reveal>
@@ -82,9 +82,9 @@ export default function Home() {
             </dl>
           </div>
         </div>
-      </section>
+      </div></section>
 
-      <section className="border-y border-line bg-sheet" aria-labelledby="stay-title">
+      <section className="bg-mist-amber" aria-labelledby="stay-title">
         <div className="wrap py-14 sm:py-20">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <SectionHead id="stay-title" title="Know what a stay may cost" text="Sample daily rates for each room. Add the days and a planned procedure to see an estimate." />
@@ -105,10 +105,10 @@ export default function Home() {
       <FirstVisit />
 
       <section className="wrap pb-6">
-        <div data-reveal className="grid justify-items-start gap-4 rounded-[10px] bg-ink p-8 text-white sm:p-14">
+        <div data-reveal className="grid justify-items-start gap-4 bandtop rounded-md bg-opd p-8 pt-12 text-white sm:p-14 sm:pt-16">
           <h2 className="display max-w-[20ch] text-4xl sm:text-5xl">{t("Need a doctor's time?")}</h2>
           <p className="max-w-[46ch] text-xl text-white/85">{t("Pick a clinic and a day. Send one message. The hospital replies to confirm your time.")}</p>
-          <a className="btn btn-light btn-lg" href={BOOK}>{t("Book a visit")}</a>
+          <a className="btn btn-primary btn-lg" href={BOOK}>{t("Book a visit")}</a>
         </div>
       </section>
     </>

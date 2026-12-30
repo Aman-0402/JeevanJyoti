@@ -80,7 +80,7 @@ export default function Stay() {
       </section>
 
       <section className="wrap pb-14">
-        <div data-reveal className="max-w-[60rem] rounded-[10px] bg-tint p-6 sm:p-8">
+        <div data-reveal className="max-w-[60rem] rounded-md bg-tint p-6 sm:p-8">
           <h2 className="text-2xl font-bold">{t("Insurance and schemes")}</h2>
           <p className="mt-2 text-lg">{t("This sample site lists no insurers or government schemes. A real hospital lists the ones it works with here, and the desk helps you check what a policy covers before admission.")}</p>
         </div>

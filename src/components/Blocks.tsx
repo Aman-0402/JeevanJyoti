@@ -20,7 +20,7 @@ import { t } from "../i18n";
 /** The top of every page but Home: the title, and a strip of floor tape in the page's own zone colour under it. */
 export function PageHead({ title, text, zone = "service", children }: { title: string; text: string; zone?: string; children?: ReactNode }) {
   return (
-    <section data-zone={zone} className="border-b-[6px] border-(--z)">
+    <section data-zone={zone} className="border-b-[6px] border-(--z) bg-[color-mix(in_srgb,var(--z)_13%,#fff)]">
       <div className="wrap py-12 sm:py-16">
         <h1 className="display max-w-[20ch] text-4xl sm:text-5xl lg:text-6xl">{t(title)}</h1>
         <p className="mt-5 max-w-[56ch] text-xl text-muted">{t(text)}</p>

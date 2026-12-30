@@ -36,7 +36,7 @@ export default function Estimator() {
     procedure && t("Procedure: {procedure}.", { procedure: t(findProcedure(procedure).name) }),
   ].filter(Boolean).join(" ");
 
-  const choice = "flex cursor-pointer flex-col gap-0.5 rounded-[10px] border border-edge bg-white p-3 transition-colors has-[:checked]:border-ink has-[:checked]:bg-tint has-[:checked]:ring-2 has-[:checked]:ring-ink has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-ink";
+  const choice = "flex cursor-pointer flex-col gap-0.5 rounded-md border border-edge bg-white p-3 transition-colors has-[:checked]:border-ink has-[:checked]:bg-tint has-[:checked]:ring-2 has-[:checked]:ring-ink has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-ink";
 
   return (
     <div className="grid gap-6 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]">
@@ -75,7 +75,7 @@ export default function Estimator() {
         {procedure && <p className="-mt-2 text-muted">{t(findProcedure(procedure).text)} {t("A usual stay is {n} days.", { n: findProcedure(procedure).days })}</p>}
       </form>
 
-      <div data-reveal className="grid content-start gap-4 rounded-[10px] bg-ink p-6 text-white sm:p-8 lg:sticky lg:top-28 lg:self-start" aria-live="polite">
+      <div data-reveal className="grid content-start gap-4 rounded-md bg-board p-6 text-white sm:p-8 lg:sticky lg:top-28 lg:self-start" aria-live="polite">
         <h2 className="text-2xl font-bold">{t("Sample estimate")}</h2>
         {result.ok ? (
           <>
