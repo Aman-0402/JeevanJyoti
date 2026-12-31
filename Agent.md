@@ -31,6 +31,7 @@ Jeevan Jyoti is a frontend-only sample website for hospitals and nursing homes, 
 - This repository is public: no patient data, no lead data, no secrets. The booking form only opens WhatsApp.
 - Respect `prefers-reduced-motion`. No sideways scroll from 320px to 2560px.
 - Medical text is general guidance written for a sample site. A real hospital must have its own doctors check every department line, check-up, procedure name and emergency line before it goes live. The Uttar Pradesh rule on what a clinical establishment must display (registration under the Clinical Establishments Act, rate list, grievance contact) is read from secondary reports, not the order itself: check the wording with the owner's lawyer.
+- The footer ends with the domain line: "On a real site you buy your own domain, in your own name and with your own ID, for the years you choose. The domain, its renewals and any legal matter about it are yours, not ours." (same meaning as `DOMAIN_NOTE` in the freelancer repo's `src/content/packages.ts`; owner's words, 2026-12-31). Keep it in the footer of every page and in any new demo built from this one. The Hindi is in `src/hi.js`; a test fails if it is missing.
 
 ## New hospital checklist
 
